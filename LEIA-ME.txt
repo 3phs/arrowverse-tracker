@@ -1,0 +1,1 @@
+Abra index.html para testar localmente. Para instalar como PWA, publique todos os arquivos na raiz de um repositório GitHub Pages via HTTPS. No Android abra a URL no Chrome e escolha Instalar aplicativo ou Adicionar à tela inicial. Exporte backup antes de mudar de navegador. A ordem segue o catálogo fornecido, sem auditoria narrativa independente.
